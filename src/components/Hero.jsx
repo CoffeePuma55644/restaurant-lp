@@ -6,7 +6,7 @@ import { fadeInUp, staggerContainer } from "../utils/animations";
 export default function Hero() {
   return (
     <div className="hero min-h-screen" style={{ backgroundImage: `url(${heroImage})` }}>
-      <div className="hero-overlay bg-opacity-70 bg-black"></div>
+      <div className="hero-overlay bg-neutral/80"></div>
       <div className="hero-content text-center text-neutral-content">
         <motion.div 
           initial="hidden"
