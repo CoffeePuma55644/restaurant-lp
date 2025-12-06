@@ -1,3 +1,23 @@
 @import "tailwindcss";
 @plugin "daisyui";
+@plugin "daisyui/theme" {
+  name: "restaurant";
+  default: true;
+  --color-primary: #FF7F11;
+  --color-primary-content: #FFFFFF;
+  --color-secondary: #FF9E43;
+  --color-secondary-content: #1A1A1A;
+  --color-accent: #E3882B;
+  --color-accent-content: #FFFFFF;
+  --color-neutral: #1A1A1A;
+  --color-neutral-content: #FFFFFF;
+  --color-base-100: #FFFFFF;
+  --color-base-200: #F7F6F4;
+  --color-base-300: #EAEAEA;
+  --color-base-content: #1A1A1A;
+  --color-info: #3ABFF8;
+  --color-success: #36D399;
+  --color-warning: #FBBD23;
+  --color-error: #F87272;
+}
 @config "../tailwind.config.js";

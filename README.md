@@ -1,16 +1,72 @@
-# React + Vite
+# Page d'atterrissage du restaurant
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Bienvenue sur le projet de page d'atterrissage du restaurant ! Il s'agit d'une application monopage moderne construite avec React.js, conçue pour créer une présence en ligne attrayante pour un restaurant.
 
-Currently, two official plugins are available:
+## Fonctionnalités
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+*   **Design Épuré**: Conçu avec Tailwind CSS et amélioré avec les composants DaisyUI, il présente une palette de couleurs personnalisée sur le thème du restaurant.
+*   **Animations Dynamiques**: Utilise la bibliothèque `motion` (probablement Framer Motion) pour des éléments d'interface utilisateur fluides et interactifs.
+*   **Icônes Intuitives**: Intègre Lucide React pour un ensemble complet d'icônes claires et évolutives.
+*   **Développement Optimisé**: Alimenté par Vite pour une expérience de développement rapide et efficace.
 
-## React Compiler
+## Technologies
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Ce projet est construit à l'aide d'un ensemble robuste de technologies web modernes :
 
-## Expanding the ESLint configuration
+*   **Framework Frontend**: React.js
+*   **Outil de construction**: Vite
+*   **Stylisation**: Tailwind CSS & DaisyUI
+*   **Animations**: Motion (Framer Motion)
+*   **Icônes**: Lucide React
+*   **Qualité du code**: ESLint
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Démarrage
+
+Suivez ces étapes pour installer et exécuter le projet sur votre machine locale.
+
+### Prérequis
+
+Assurez-vous d'avoir installé les éléments suivants :
+
+*   [Node.js](https://nodejs.org/) (version LTS recommandée)
+*   [pnpm](https://pnpm.io/installation) (un gestionnaire de paquets rapide et efficace en termes d'espace disque)
+
+### Installation
+
+1.  **Cloner le dépôt** :
+    ```bash
+    git clone <url-du-depot> # Remplacez par l'URL de votre dépôt
+    cd restaurant-lp
+    ```
+2.  **Installer les dépendances** :
+    ```bash
+    pnpm install
+    ```
+
+### Exécution du projet
+
+*   **Serveur de développement** :
+    Pour démarrer le serveur de développement local avec rechargement à chaud :
+    ```bash
+    pnpm dev
+    ```
+    Ouvrez votre navigateur à l'adresse `http://localhost:5173` (ou l'adresse affichée dans votre terminal).
+
+*   **Construction pour la production** :
+    Pour compiler le projet pour le déploiement :
+    ```bash
+    pnpm build
+    ```
+    Les fichiers statiques optimisés seront générés dans le répertoire `dist`.
+
+*   **Prévisualisation de la version de production** :
+    Pour servir la version de production localement :
+    ```bash
+    pnpm preview
+    ```
+
+*   **Linting** :
+    Pour vérifier le code source pour les problèmes de style et de qualité :
+    ```bash
+    pnpm lint
+    ```
