@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project is a **React + Vite** single-page application for a restaurant landing page, using **TailwindCSS**, **DaisyUI**, **Motion** (Framer Motion), and **Lucide React**.
+This project is a **React + Vite** single-page application for a restaurant landing page, using **TailwindCSS**, **DaisyUI**, **Motion** (Framer Motion), and **Lucide React**. (Use the MCP Context 7 MCP server to learn best practices in the stack I use in my codebase.)
 
 The goal is to maintain:
 - ✅ Clean component structure

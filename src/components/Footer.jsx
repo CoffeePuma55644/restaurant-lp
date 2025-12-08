@@ -1,69 +1,23 @@
 import React from 'react';
 import { MapPin, Phone, Clock } from "lucide-react";
 import { motion } from "motion/react";
+import AnimatedShape from "./ui/AnimatedShape";
+import { footerShapes, contactInfo } from "../data/content";
+
+const iconComponents = {
+  MapPin,
+  Phone,
+  Clock
+};
 
 export default function Footer() {
   return (
     <footer className="relative bg-neutral text-neutral-content overflow-hidden">
       {/* Animated Background Shapes */}
       <div className="absolute inset-0 pointer-events-none opacity-20">
-        {/* Square */}
-        <motion.div 
-          animate={{ 
-            rotate: 360,
-            y: [0, -30, 0],
-            x: [0, 20, 0]
-          }}
-          transition={{ 
-            duration: 20, 
-            repeat: Infinity, 
-            ease: "linear" 
-          }}
-          className="absolute top-10 left-10 w-24 h-24 border-2 border-primary/30 rounded-xl"
-        />
-        
-        {/* Diamond (Rotated Square) */}
-        <motion.div 
-          animate={{ 
-            rotate: [45, 225, 45],
-            scale: [1, 1.2, 1]
-          }}
-          transition={{ 
-            duration: 15, 
-            repeat: Infinity, 
-            ease: "easeInOut" 
-          }}
-          className="absolute top-20 right-20 w-16 h-16 bg-secondary/20 blur-sm"
-        />
-
-        {/* Triangle (using clip-path) */}
-        <motion.div 
-          animate={{ 
-            y: [0, 40, 0],
-            rotate: [-10, 10, -10]
-          }}
-          transition={{ 
-            duration: 12, 
-            repeat: Infinity, 
-            ease: "easeInOut" 
-          }}
-          className="absolute bottom-20 left-1/4 w-32 h-32 bg-accent/10"
-          style={{ clipPath: "polygon(50% 0%, 0% 100%, 100% 100%)" }}
-        />
-
-        {/* Circle */}
-        <motion.div 
-          animate={{ 
-            scale: [1, 1.5, 1],
-            opacity: [0.3, 0.6, 0.3]
-          }}
-          transition={{ 
-            duration: 8, 
-            repeat: Infinity, 
-            ease: "easeInOut" 
-          }}
-          className="absolute bottom-10 right-1/3 w-20 h-20 rounded-full border border-white/20"
-        />
+        {footerShapes.map((shape, index) => (
+          <AnimatedShape key={index} {...shape} />
+        ))}
       </div>
 
       {/* Main Content */}
@@ -89,38 +43,22 @@ export default function Footer() {
 
           {/* Info Grid */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 w-full max-w-4xl mt-4">
-            <motion.div 
-              whileHover={{ scale: 1.05 }}
-              className="flex flex-col items-center gap-3 p-4 rounded-lg hover:bg-white/5 transition-colors"
-            >
-              <div className="p-3 bg-primary/10 rounded-full text-primary">
-                <MapPin size={24}/>
-              </div>
-              <h6 className="font-bold uppercase tracking-wider text-sm">Adresse</h6>
-              <p className="opacity-70">Socimat, Kinshasa</p>
-            </motion.div>
-
-            <motion.div 
-              whileHover={{ scale: 1.05 }}
-              className="flex flex-col items-center gap-3 p-4 rounded-lg hover:bg-white/5 transition-colors"
-            >
-              <div className="p-3 bg-primary/10 rounded-full text-primary">
-                <Phone size={24}/>
-              </div>
-              <h6 className="font-bold uppercase tracking-wider text-sm">Réservation</h6>
-              <p className="opacity-70">+243 012 345 678</p>
-            </motion.div>
-
-            <motion.div 
-              whileHover={{ scale: 1.05 }}
-              className="flex flex-col items-center gap-3 p-4 rounded-lg hover:bg-white/5 transition-colors"
-            >
-              <div className="p-3 bg-primary/10 rounded-full text-primary">
-                <Clock size={24}/>
-              </div>
-              <h6 className="font-bold uppercase tracking-wider text-sm">Horaires</h6>
-              <p className="opacity-70">Mar-Dim: 19h - 23h</p>
-            </motion.div>
+            {contactInfo.map((info, index) => {
+              const IconComponent = iconComponents[info.icon];
+              return (
+                <motion.div 
+                  key={index}
+                  whileHover={{ scale: 1.05 }}
+                  className="flex flex-col items-center gap-3 p-4 rounded-lg hover:bg-white/5 transition-colors"
+                >
+                  <div className="p-3 bg-primary/10 rounded-full text-primary">
+                    <IconComponent size={24}/>
+                  </div>
+                  <h6 className="font-bold uppercase tracking-wider text-sm">{info.title}</h6>
+                  <p className="opacity-70">{info.value}</p>
+                </motion.div>
+              );
+            })}
           </div>
 
           {/* Social Links */}

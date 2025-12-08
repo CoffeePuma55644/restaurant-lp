@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { motion, useScroll, useTransform, useMotionValueEvent } from "motion/react";
 import logo from '../assets/logo.svg';
+import Button from './ui/Button';
 
 export default function Navbar() {
   const { scrollY } = useScroll();
@@ -76,7 +77,9 @@ export default function Navbar() {
           </ul>
         </div>
         <div className="navbar-end">
-          <a className="btn btn-primary btn-sm text-white border-none">Réserver</a>
+          <Button variant="primary" size="sm" className="text-white border-none">
+            Réserver
+          </Button>
         </div>
       </motion.div>
     </div>

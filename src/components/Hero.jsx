@@ -2,6 +2,7 @@ import React from "react";
 import { motion } from "motion/react";
 import heroImage from "../assets/images/hero.webp";
 import { fadeInUp, staggerContainer } from "../utils/animations";
+import Button from "./ui/Button";
 
 export default function Hero() {
   return (
@@ -31,12 +32,12 @@ export default function Hero() {
             authentiques et ambiance raffinée pour vos moments d'exception.
           </motion.p>
           <motion.div variants={fadeInUp} className="flex gap-4 justify-center">
-            <button className="btn btn-primary btn-lg">
+            <Button variant="primary" size="lg">
               Découvrir le Menu
-            </button>
-            <button className="btn btn-outline btn-secondary btn-lg text-white">
+            </Button>
+            <Button variant="outline" size="lg" className="text-white">
               Réserver une Table
-            </button>
+            </Button>
           </motion.div>
         </motion.div>
       </div>
