@@ -170,7 +170,7 @@ export const chefStory = {
   name: "Chef Jean-Pierre Beaumont",
   title: "Fondateur & Chef Exécutif",
   image:
-    "https://images.unsplash.com/photo-1577270053126-25f9c2cb1b96?w=600&h=600&fit=crop",
+    "https://img.freepik.com/photos-gratuite/chef-cuisinant-dans-cuisine-portant-tenue-professionnelle_23-2151208270.jpg?semt=ais_hybrid&w=740&q=80",
   description:
     "Avec plus de 20 ans d'expérience en gastronomie française, le Chef Beaumont a transformé sa passion en une maison prestigieuse. Formé aux côtés des plus grands maîtres culinaires, il crée chaque jour une expérience inoubliable.",
   highlights: [
@@ -185,14 +185,14 @@ export const galleryImages = [
   {
     id: 1,
     image:
-      "https://images.unsplash.com/photo-1504674900152-b8b3dc2f51f1?w=600&h=500&fit=crop",
+      "https://plus.unsplash.com/premium_photo-1661878753059-af0b5103f791?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE0fHx8ZW58MHx8fHx8",
     alt: "Ambiance restaurant élégante",
     title: "Ambiance Élégante",
   },
   {
     id: 2,
     image:
-      "https://images.unsplash.com/photo-1519671482677-60fc3baa76fa?w=600&h=500&fit=crop",
+      "https://www.fourseasons.com/alt/img-opt/~70.1530.80,4444-0,0000-2839,1111-1597,0000/publish/content/dam/fourseasons/images/web/PAR/PAR_1776_original.jpg",
     alt: "Plat signature du chef",
     title: "Plat Signature",
   },
@@ -206,7 +206,7 @@ export const galleryImages = [
   {
     id: 4,
     image:
-      "https://images.unsplash.com/photo-1548521882-ec2d37ad7a9b?w=600&h=500&fit=crop",
+      "https://lecomptoirdessaveurs.fr/wp-content/uploads/2025/08/1754953759-mousse-au-chocolat-a-laquafaba-une-recette-sans-oeufs-1024x585.jpg",
     alt: "Dessert raffiné et savoureux",
     title: "Dessert Raffiné",
   },
@@ -220,7 +220,7 @@ export const galleryImages = [
   {
     id: 6,
     image:
-      "https://images.unsplash.com/photo-1414235077418-3a51713f00d0?w=600&h=500&fit=crop",
+      "https://cdn.metro-online.com/-/media/Project/MCW/FR_Metro/Images/opengraph-page/blog/cuisine-ouverte.jpg?rev=557c6b47084543f390b1ecd261c3a701",
     alt: "Cuisine ouverte et transparente",
     title: "Cuisine Ouverte",
   },

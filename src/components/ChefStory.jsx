@@ -1,4 +1,4 @@
-import React from 'react';
+import React from "react";
 import { motion } from "motion/react";
 import SectionHeader from "./ui/SectionHeader";
 import { chefStory } from "../data/content";
@@ -8,7 +8,7 @@ export default function ChefStory() {
   return (
     <section className="py-20 px-4 lg:px-8 bg-base-100">
       <div className="max-w-7xl mx-auto">
-        <SectionHeader 
+        <SectionHeader
           title="Rencontrez Notre Chef"
           subtitle="L'âme et le cœur de notre cuisine"
         />
@@ -22,7 +22,7 @@ export default function ChefStory() {
             whileHover={{ scale: 1.02 }}
           >
             <div className="relative overflow-hidden rounded-2xl shadow-2xl">
-              <img 
+              <img
                 src={chefStory.image}
                 alt={chefStory.name}
                 className="w-full h-full object-cover"
@@ -42,7 +42,9 @@ export default function ChefStory() {
               <motion.h3 className="text-4xl font-bold text-base-content mb-2">
                 {chefStory.name}
               </motion.h3>
-              <p className="text-lg text-primary font-semibold">{chefStory.title}</p>
+              <p className="text-lg text-primary font-semibold">
+                {chefStory.title}
+              </p>
             </div>
 
             <p className="text-lg text-base-content/80 leading-relaxed">
